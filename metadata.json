@@ -1,0 +1,7 @@
+{
+  "name": "(Eng & Vie) Sapa Paragliding Adventure - Vietnam Adventure OTA",
+  "description": "A premium adventure travel booking platform for paragliding and high-adrenaline experiences in Vietnam, featuring mobile-first design and SEO optimization.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
